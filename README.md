@@ -1,4 +1,4 @@
-# Karobar Desk — WhatsApp AI Ordering, Role-Based Store Ops & Road-Batched Dispatch
+# Dastak — WhatsApp AI Ordering, Role-Based Store Ops & Road-Batched Dispatch
 
 **AWSome Build Hackathon 1.0 (GIKI) · Theme: _Karobar, Redefined_**  
 **Tracks Targeted:** `01 Orders & Operations` · `02 Customers` · `04 People & Teams`
@@ -72,5 +72,5 @@ Pakistani SMBs around campus and Topi Bazaar (tuck shops, cafes, stationery stor
 ---
 
 ## Presentation & External Packages Disclosure
-- Hackathon Pitch Deck: [Karobar_Desk_Hackathon_Presentation.pptx](Karobar_Desk_Hackathon_Presentation.pptx) (5-minute format with speaker notes)
+- Hackathon Pitch Deck: [Dastak_Hackathon_Presentation.pptx](Dastak_Hackathon_Presentation.pptx) · [Dastak_Hackathon_Presentation.pdf](Dastak_Hackathon_Presentation.pdf) (3-minute pitch format + speaker notes)
 - Open-Source / Third-Party Libraries Used: FastAPI, Pydantic, Boto3, React, Vite, Tailwind CSS, Lucide Icons, Leaflet, OpenStreetMap & OSRM routing API, `whatsapp-web.js`, and `python-pptx`.

@@ -222,7 +222,7 @@ export default function App() {
           <div>
             <div className="flex items-center gap-2.5">
               <span className="rounded-lg bg-emerald-700 px-2.5 py-0.5 text-xs font-bold text-white">
-                Karobar Desk
+                Dastak
               </span>
               <h1 className="text-base font-bold text-slate-900 sm:text-lg">
                 GIKI &amp; Multi-Store Order &amp; Dispatch Console
@@ -443,7 +443,7 @@ export default function App() {
 
         {!state ? (
           <div className="rounded-xl border border-stone-200 bg-white py-20 text-center text-sm text-slate-500">
-            Connecting to Karobar Desk backend...
+            Connecting to Dastak backend...
           </div>
         ) : tab === "approvals" ? (
           <ApprovalsTab

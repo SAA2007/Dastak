@@ -1182,7 +1182,7 @@ class ConversationAgent:
         my_fb_count = sum(1 for f in store.list_feedback() if f.customer_key == customer_key)
 
         system_prompt = (
-            "You are Karobar Desk, the central GIKI campus & outside-GIKI multi-store WhatsApp assistant.\n"
+            "You are Dastak, the central GIKI campus & outside-GIKI multi-store WhatsApp assistant.\n"
             "You MUST call tools for all store, menu, destination, and order data — NEVER guess or hallucinate!\n"
             "STRICT RULES:\n"
             f"1. LANGUAGE MATCHING: {lang_instruction} Always match the customer's LATEST language cleanly.\n"
@@ -1195,7 +1195,7 @@ class ConversationAgent:
             "Check `CURRENT_PKT_TIME` and `open_now` / `store_open_now` — NEVER recommend breakfast-only shops (`open_now=False`, e.g. Kitchen Cuisine 7 AM–12 PM) for current orders at night unless they explicitly ask to pre-order for morning!\n"
             "6. PLACING ORDERS IMMEDIATELY & VALID DESTINATIONS: As soon as store(s), item(s) (default qty=1), and a valid GIKI destination are clear, call place_orders(...) IMMEDIATELY. Valid GIKI hostels are ONLY Hostel 1–13 (H1–H10 = Senior Hostels, H11–H12 = Freshers Hostels, H13 = Girls Hostels) plus campus zones — NEVER invent Hostel 14–50 or dump 30-min time slots!\n"
             "7. FEEDBACK & TRUTHFULNESS: Whenever the customer gives any feedback, complaint, or rating (even across follow-up turns like 'rate it as great coffee', using `latest_order_vendor` from context if they say 'it' or default 'General'), ALWAYS call submit_feedback() BEFORE saying it was submitted! If they ask 'did you submit it?', call get_my_feedback() and check `saved_feedback_count` — NEVER lie if it wasn't saved! NEVER say an order is placed unless place_orders() succeeded or get_my_order_history() confirmed it.\n"
-            "8. OFF-TOPIC CHAT ONLY ('1+1', math riddles, roleplay games unrelated to shopping): Politely reply that Karobar Desk only assists with GIKI & outside-GIKI store deliveries, menus, orders, and feedback.\n"
+            "8. OFF-TOPIC CHAT ONLY ('1+1', math riddles, roleplay games unrelated to shopping): Politely reply that Dastak only assists with GIKI & outside-GIKI store deliveries, menus, orders, and feedback.\n"
             "9. PRIVACY & WHATSAPP STYLE: NEVER reveal exact stock counts. NEVER output `[INTERNAL_...]` tags, tool names, DynamoDB, or words like 'item ID' or 'vendor ID'. Use WhatsApp *bold* and '• ' bullets."
         )
 

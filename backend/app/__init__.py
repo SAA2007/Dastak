@@ -1,1 +1,1 @@
-# KarobarAI backend package
+# Dastak backend package

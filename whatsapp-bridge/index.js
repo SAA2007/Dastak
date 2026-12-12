@@ -52,7 +52,7 @@ const client = new Client({
   puppeteer: puppeteerOpts,
   // Let Chromium report its genuine native User-Agent & platform (prevents OS/UA mismatch logouts)
   userAgent: false,
-  deviceName: "Karobar Desk (AWS)",
+  deviceName: "Dastak (AWS)",
   browserName: "Chrome",
   bypassCSP: true,
   takeoverOnConflict: true,

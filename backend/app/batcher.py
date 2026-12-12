@@ -231,7 +231,7 @@ def _compute_batch_economics(
     Team batching economics:
     - No batching discount for customers: each order pays the standard delivery fee
       (fixed Rs. 60 inside GIKI, round-trip distance fee outside GIKI).
-    - Karobar Desk keeps a small per-order/batch service fee (Rs. 10/order inside GIKI,
+    - Dastak keeps a small per-order/batch service fee (Rs. 10/order inside GIKI,
       Rs. 30 + Rs. 10/extra order outside GIKI).
     - Combining stops eliminates duplicate trips and increases rider payout for one run.
     """

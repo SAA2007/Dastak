@@ -11,6 +11,7 @@
 *.key
 connect-wa-to-ec2.ps1
 AWSome Theme.pdf
+AWSome_hackathon_presentation_timings_and_instructions.pdf
 *.log
 scratch/
 browser_evidence/

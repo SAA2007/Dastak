@@ -1,4 +1,4 @@
-Write-Host "Stopping Karobar Desk processes (Backend :8000, Frontend :5173, WhatsApp Bridge :3001)..." -ForegroundColor Yellow
+Write-Host "Stopping Dastak processes (Backend :8000, Frontend :5173, WhatsApp Bridge :3001)..." -ForegroundColor Yellow
 
 $ports = @(8000, 5173, 3001)
 foreach ($p in $ports) {

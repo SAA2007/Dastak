@@ -1,12 +1,12 @@
 $Root = Split-Path -Parent $MyInvocation.MyCommand.Path
 
-Write-Host "Starting KarobarAI Backend (FastAPI on :8000)..." -ForegroundColor Cyan
+Write-Host "Starting Dastak Backend (FastAPI on :8000)..." -ForegroundColor Cyan
 Start-Process powershell -ArgumentList "-NoExit", "-Command", "cd '$Root\backend'; .\.venv\Scripts\uvicorn.exe app.main:app --host 127.0.0.1 --port 8000 --reload"
 
-Write-Host "Starting KarobarAI Operator UI (Vite on :5173)..." -ForegroundColor Cyan
+Write-Host "Starting Dastak Operator UI (Vite on :5173)..." -ForegroundColor Cyan
 Start-Process powershell -ArgumentList "-NoExit", "-Command", "cd '$Root\frontend'; npm run dev"
 
-Write-Host "Starting KarobarAI WhatsApp Bridge (Node on :3001)..." -ForegroundColor Cyan
+Write-Host "Starting Dastak WhatsApp Bridge (Node on :3001)..." -ForegroundColor Cyan
 Start-Process powershell -ArgumentList "-NoExit", "-Command", "cd '$Root\whatsapp-bridge'; npm start"
 
 Write-Host ""

@@ -180,7 +180,7 @@ async def lifespan(_app: FastAPI):
 
 
 app = FastAPI(
-    title="Karobar Desk — GIKI & Multi-Store Order & Dispatch API",
+    title="Dastak — GIKI & Multi-Store Order & Dispatch API",
     version="2.0.0",
     lifespan=lifespan,
 )
@@ -1066,4 +1066,4 @@ async def serve_spa_root():
                 "Pragma": "no-cache",
             },
         )
-    return {"message": "Karobar Desk API running. Start Vite on :5173 or build frontend/dist."}
+    return {"message": "Dastak API running. Start Vite on :5173 or build frontend/dist."}
