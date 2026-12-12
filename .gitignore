@@ -1,0 +1,37 @@
+# Secrets & local credentials - NEVER COMMIT
+.env
+.env.*
+!.env.example
+*.csv
+*Meganova*.txt
+*DuckDns*.txt
+*Token*.txt
+*accessKeys*.csv
+*.pem
+*.key
+connect-wa-to-ec2.ps1
+AWSome Theme.pdf
+*.log
+scratch/
+browser_evidence/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Node / Frontend / WhatsApp Web session
+node_modules/
+dist/
+build/
+.wwebjs_auth/
+.wwebjs_cache/
+whatsapp-bridge/session/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/

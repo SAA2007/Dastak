@@ -1,0 +1,15 @@
+{
+  "name": "karobar-whatsapp-bridge",
+  "version": "1.0.0",
+  "description": "WhatsApp Web bridge for KarobarAI extra demo number (Human-in-the-loop gated)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "qrcode": "^1.5.4",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.26.0"
+  }
+}
